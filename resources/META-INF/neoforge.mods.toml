@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="dragon_camera_compat"
+version="1.0.0"
+displayName="Dragon Camera Compat"
+description='''Temporarily bypasses Leawind's Third Person while riding Book of Dragons dragons.'''
+[[mixins]]
+config="dragon_camera_compat.mixins.json"
+[[dependencies.dragon_camera_compat]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.dragon_camera_compat]]
+modId="leawind_third_person"
+type="required"
+versionRange="[2.3.0,2.4)"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.dragon_camera_compat]]
+modId="bookofdragons"
+type="required"
+versionRange="[1.4.2,1.5)"
+ordering="AFTER"
+side="CLIENT"
